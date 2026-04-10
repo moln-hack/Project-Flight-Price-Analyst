@@ -1,0 +1,1169 @@
+{
+  "status": "success",
+  "source": "google_flights",
+  "query": {
+    "origin": "JFK",
+    "destination": "LAX",
+    "date_range": "2026-07-15 to 2026-07-19"
+  },
+  "dates_searched": [
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-18",
+    "2026-07-19"
+  ],
+  "num_offers": 50,
+  "offers": [
+    {
+      "total_price": 144.81,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "367 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1023",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 16:17",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:24",
+              "duration": "367 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 153.49,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 353",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 16:20",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:30",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 176.24,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "358 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 3",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 11:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 13:58",
+              "duration": "358 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 127.46,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "354 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 223",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 07:30",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 10:24",
+              "duration": "354 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 148.86,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "372 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 923",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 21:40",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-16 00:52",
+              "duration": "372 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 172.69,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1523",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 15:15",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 18:15",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 183.3,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 823",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 17:50",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 21:00",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 156.82,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 713",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 08:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 11:00",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 184.57,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "348 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 123",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 08:48",
+              "duration": "348 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 162.34,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "361 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 171",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-15 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 09:01",
+              "duration": "361 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-15"
+    },
+    {
+      "total_price": 127.27,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "367 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1023",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 16:17",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:24",
+              "duration": "367 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 179.29,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 353",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 16:20",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:30",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 162.15,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "358 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 3",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 11:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 13:58",
+              "duration": "358 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 126.44,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "354 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 223",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 07:30",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 10:24",
+              "duration": "354 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 145.25,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "372 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 923",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 21:40",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-16 00:52",
+              "duration": "372 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 166.21,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1523",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 15:15",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 18:15",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 150.25,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 823",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 17:50",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 21:00",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 183.79,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 713",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 08:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 11:00",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 206.54,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "348 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 123",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 08:48",
+              "duration": "348 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 161.02,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "361 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 171",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-16 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 09:01",
+              "duration": "361 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-16"
+    },
+    {
+      "total_price": 151.75,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "367 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1023",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 16:17",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:24",
+              "duration": "367 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 189.64,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 353",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 16:20",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:30",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 179.94,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "358 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 3",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 11:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 13:58",
+              "duration": "358 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 124.63,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "354 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 223",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 07:30",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 10:24",
+              "duration": "354 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 158.07,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "372 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 923",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 21:40",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-16 00:52",
+              "duration": "372 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 155.96,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1523",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 15:15",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 18:15",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 143.96,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 823",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 17:50",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 21:00",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 157.34,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 713",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 08:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 11:00",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 208.7,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "348 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 123",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 08:48",
+              "duration": "348 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 194.88,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "361 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 171",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-17 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 09:01",
+              "duration": "361 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-17"
+    },
+    {
+      "total_price": 151.81,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "367 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1023",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 16:17",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:24",
+              "duration": "367 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 191.34,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 353",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 16:20",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:30",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 191.05,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "358 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 3",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 11:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 13:58",
+              "duration": "358 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 158.73,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "354 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 223",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 07:30",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 10:24",
+              "duration": "354 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 133.93,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "372 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 923",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 21:40",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-16 00:52",
+              "duration": "372 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 166.56,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1523",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 15:15",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 18:15",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 180.21,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 823",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 17:50",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 21:00",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 185.36,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 713",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 08:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 11:00",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 209.51,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "348 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 123",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 08:48",
+              "duration": "348 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 193.39,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "361 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 171",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-18 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 09:01",
+              "duration": "361 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-18"
+    },
+    {
+      "total_price": 147.53,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "367 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1023",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 16:17",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:24",
+              "duration": "367 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 154.61,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 353",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 16:20",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 19:30",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 173.57,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "358 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 3",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 11:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 13:58",
+              "duration": "358 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 130.22,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "354 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 223",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 07:30",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 10:24",
+              "duration": "354 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 121.48,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "372 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 923",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 21:40",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-16 00:52",
+              "duration": "372 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 150.85,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 1523",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 15:15",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 18:15",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 144.37,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "370 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 823",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 17:50",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 21:00",
+              "duration": "370 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 167.08,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "360 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "Delta",
+              "airline_code": "DL",
+              "flight_number": "DL 713",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 08:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 11:00",
+              "duration": "360 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 196.69,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "348 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "JetBlue",
+              "airline_code": "B6",
+              "flight_number": "B6 123",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 08:48",
+              "duration": "348 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    },
+    {
+      "total_price": 181.34,
+      "currency": "USD",
+      "itineraries": [
+        {
+          "duration": "361 min",
+          "stops": 0,
+          "segments": [
+            {
+              "airline": "American",
+              "airline_code": "AA",
+              "flight_number": "AA 171",
+              "departure_airport": "JFK",
+              "departure_time": "2026-07-19 2026-07-15 06:00",
+              "arrival_airport": "LAX",
+              "arrival_time": "2026-07-15 09:01",
+              "duration": "361 min"
+            }
+          ]
+        }
+      ],
+      "departure_date": "2026-07-19"
+    }
+  ]
+}

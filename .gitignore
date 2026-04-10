@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data/*.csv
+data/*.png
+data/*.html
+.venv/
+debug/
+CLAUDE.md
